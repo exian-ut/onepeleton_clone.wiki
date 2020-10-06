@@ -1,74 +1,74 @@
 # Postgres Database Schema
 
-# users
-| column name     | data type | details                   |
-|-----------------|-----------|---------------------------|
-| id              | integer   | not null, primary key     |
-| username        | string    | not null, indexed, unique |
-| email           | string    | not null, indexed, unique |
-| password_digest | string    | not null                  |
-| session_token   | string    | not null, indexed, unique |
-| is_instructor   | boolean   | not null                  |
-| created_at      | datetime  | not null                  |
-| updated_at      | datetime  | not null                  |
+# `users`
+| column name       | data type | details                   |
+|-------------------|-----------|---------------------------|
+| `id`              | integer   | not null, primary key     |
+| `username`        | string    | not null, indexed, unique |
+| `email`           | string    | not null, indexed, unique |
+| `password_digest` | string    | not null                  |
+| `session_token`   | string    | not null, indexed, unique |
+| `is_instructor`   | boolean   | not null                  |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true 
 
-# classes
-| column name    | data type | details                            |
-|----------------|-----------|------------------------------------|
-| id             | integer   | not null, primary key              |
-| name           | string    | not null, indexed, unique          |
-| date           | datetime  | not null                           |
-| skill_level    | string    | not null                           |
-| category       | string    | not null                           |
-| instructor_id  | integer   | not null, indexed, foreign key     |
-| created_at     | datetime  | not null                           |
-| updated_at     | datetime  | not null                           |
+# `classes`
+| column name      | data type | details                            |
+|------------------|-----------|------------------------------------|
+| `id`             | integer   | not null, primary key              |
+| `name`           | string    | not null, indexed, unique          |
+| `date`           | datetime  | not null                           |
+| `skill_level`    | string    | not null                           |
+| `category`       | string    | not null                           |
+| `instructor_id`  | integer   | not null, indexed, foreign key     |
+| `created_at`     | datetime  | not null                           |
+| `updated_at`     | datetime  | not null                           |
 * index on name, unique: true 
 * index on instructor_id, unique: true 
 
-# user_classes
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| user_id     | integer   | not null, indexed, foreign key |
-| class_id    | integer   | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+# `user_classes`
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `user_id`     | integer   | not null, indexed, foreign key |
+| `class_id`    | integer   | not null, indexed, foreign key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
 * user_id references users
 * class_id references classes
 
-# user_follows
-| column name      | data type | details                        |
-|------------------|-----------|--------------------------------|
-| id               | integer   | not null, primary key          |
-| user_id          | integer   | not null, indexed, foreign key |
-| followed_user_id | integer   | not null, indexed, foreign key |
-| created_at       | datetime  | not null                       |
-| updated_at       | datetime  | not null                       |
+# `user_follows`
+| column name        | data type | details                        |
+|--------------------|-----------|--------------------------------|
+| `id`               | integer   | not null, primary key          |
+| `user_id`          | integer   | not null, indexed, foreign key |
+| `followed_user_id` | integer   | not null, indexed, foreign key |
+| `created_at`       | datetime  | not null                       |
+| `updated_at`       | datetime  | not null                       |
 * user_id references users
 * followed_user_id references users
 * index on [:user_id, :followed_user_id], unique: true
 
-# challenges
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| name        | string    | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+# `challenges`
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `name`        | string    | not null, indexed, foreign key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
 * index on name, unique: true 
 
-# user_challenges
-| column name      | data type | details                        |
-|------------------|-----------|--------------------------------|
-| id               | integer   | not null, primary key          |
-| user_id          | integer   | not null, indexed, foreign key |
-| challenge_id     | integer   | not null, indexed, foreign key |
-| created_at       | datetime  | not null                       |
-| updated_at       | datetime  | not null                       |
+# `user_challenges`
+| column name        | data type | details                        |
+|--------------------|-----------|--------------------------------|
+| `id`               | integer   | not null, primary key          |
+| `user_id`          | integer   | not null, indexed, foreign key |
+| `challenge_id`     | integer   | not null, indexed, foreign key |
+| `created_at`       | datetime  | not null                       |
+| `updated_at`       | datetime  | not null                       |
 * user_id references users
 * challenge_id references challenges
 * index on [:user_id, :challenge_id], unique: true
