@@ -70,7 +70,7 @@
     loading: true/false
   },
   errors: {
-    login: ["In correct username or email/password combination"],
+    login: ["Incorrect username or email/password combination"],
     classForm: ["Class is full or not available"]
   },
   session: { currentUserId: 1 }
