@@ -57,6 +57,9 @@
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `name`        | string    | not null, indexed, foreign key |
+| `start_date`  | datetime  |                                |
+| `end_date`    | datetime  |                                |
+| `active`      | boolean   | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 * index on name, unique: true 
