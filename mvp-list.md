@@ -17,7 +17,7 @@ UnoPeloton, a OnePeloton clone, is a website that displays OnePeloton's products
 ### 5. Products
 * Users can browse different products
 * Users can add items to cart
-### 6. Production README 
-### BONUS: Schedule
+### 6. Schedule
 * Users can view a complete schedule of classes that are coming up 
 * Users can cancel/join a class 
+### 7. Production README 
