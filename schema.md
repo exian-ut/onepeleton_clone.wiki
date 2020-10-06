@@ -20,6 +20,7 @@
 |----------------|-----------|------------------------------------|
 | id             | integer   | not null, primary key              |
 | name           | string    | not null, indexed, unique          |
+| date           | datetime  | not null                           |
 | skill_level    | string    | not null                           |
 | category       | string    | not null                           |
 | instructor_id  | integer   | not null, indexed, foreign key     |
