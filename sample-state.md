@@ -36,7 +36,10 @@
     challenges: {
       10: {
         id: 10,
-        name: "The Annual"
+        name: "The Annual",
+        startDate: "2020-10-01 06:00:00",
+        endDate: "2021-10-01 06:00:00",
+        active: true/false
       }
     },
     userClasses: {
@@ -70,7 +73,7 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username or email/password combination"],
+    login: ["In correct username or email/password combination"],
     classForm: ["Class is full or not available"]
   },
   session: { currentUserId: 1 }
