@@ -14,11 +14,21 @@ UnoPeloton, a OnePeloton clone, is a website that displays OnePeloton's products
 * Users sign up for an instructor-led workout
 * Users can browse different category of classes
 * Users can cancel previously signed-up classes 
+* Live & Upcoming section displays upcoming classes with countdown 
 ### 5. Challenges
 * Users can browse different challenges
 * Users can join challenges
 * Users can view upcoming, active, and completed challenges
+* Each challenge displays the number of participants 
 ### 6. Schedule
 * Users can view a complete schedule of classes that are coming up 
 * Users can cancel/join a class 
+* Each class displays the instructor and their profile pictures 
 ### 7. Production README 
+### BONUS: Homepage
+* Displays hero image and navigation bar
+* Displays description of Peloton's product
+### BONUS: Bikes
+* Displays Peloton's bike products
+### BONUS: Cart
+* Users can add items to cart 
