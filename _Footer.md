@@ -1,3 +1,0 @@
-# UnoPeloton Design Documents
-* [MVP list](https://github.com/eric2523/onepeleton_clone/wiki/mvp-list)
-* [Schema](https://github.com/eric2523/onepeleton_clone/wiki/schema)
