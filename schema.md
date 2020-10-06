@@ -28,6 +28,7 @@
 | `updated_at`     | datetime  | not null                           |
 * index on name, unique: true 
 * index on instructor_id, unique: true 
+* as of now a class has_one instructor
 
 # `user_classes`
 | column name   | data type | details                        |
@@ -51,14 +52,15 @@
 * user_id references users
 * followed_user_id references users
 * index on [:user_id, :followed_user_id], unique: true
+// this pairing will allow a user to only follow another user once 
 
 # `challenges`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
-| `name`        | string    | not null, indexed, foreign key |
-| `start_date`  | datetime  |                                |
-| `end_date`    | datetime  |                                |
+| `name`        | string    | not null, indexed              |
+| `start_date`  | datetime  | not null                       |
+| `end_date`    | datetime  | not null                       |
 | `active`      | boolean   | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
@@ -75,3 +77,4 @@
 * user_id references users
 * challenge_id references challenges
 * index on [:user_id, :challenge_id], unique: true
+// pairing will allow for a user to follow one challenge once 
