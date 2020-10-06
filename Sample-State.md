@@ -1,0 +1,78 @@
+```js
+{
+  entities: {
+    users: { 
+      1: {
+        id: 1,
+        username: "pedaltothemedal5",
+        email: "ilovebiking@gmail.com",
+        isInstructor: true/false
+      },
+      2: {
+        id: 2,
+        username: "datspeed",
+        email: "bananacat@yahoo.com",
+        isInstructor: true/false
+      }
+    },
+    classes: {
+      1: {
+        id: 1,
+        name: "Slow and Steady",
+        date: "2020-10-15 16:00:00",
+        skillLevel: "intermediate",
+        category: "cycling",
+        instructorId: 2
+      },
+      5: {
+        id: 5,
+        name: "Morning HIIT",
+        date: "2020-11-05 07:00:00",
+        skillLevel: "advanced",
+        category: "cardio",
+        instructorId: 2
+      }
+    },
+    challenges: {
+      10: {
+        id: 10,
+        name: "The Annual"
+      }
+    },
+    userClasses: {
+      1: {
+        id: 1,
+        userId: 1,
+        classId: 1
+      },
+      2: {
+        id: 2,
+        userId: 2,
+        classId: 5
+      }
+    },
+    userFollows: {
+      1: {
+        id: 1,
+        userId: 1,
+        followedUserId: 2
+      }
+    },
+    userChallenges: {
+      3: {
+        id: 3,
+        userId: 1,
+        challengeId: 10
+      }
+    }
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["In correct username or email/password combination"],
+    classForm: ["Class is full or not available"]
+  },
+  session: { currentUserId: 1 }
+}
+```
