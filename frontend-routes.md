@@ -1,0 +1,29 @@
+## Frontend Routes
+* `/login`
+    * `SessionForm` 
+    * `SigninContainer`
+* `/signup`
+    * `SessionForm` 
+    * `SignupContainer`
+* `/users/:userId`
+    * `ProfileComponent`
+        * `PersonalBioComponent`
+            * `TagIndex`
+                * `TagIndexItem`
+            * `SearchComponent`
+                * `SearchIndex`
+                    * `SearchIndexItem`
+            * `FollowIndex`
+                * `FollowIndexItem`
+        * `ClassTakenComponent`
+            * `ClassIndex`
+                * `ClassIndexItem`
+        * `AchievementComponent`
+            * `AchievementIndex`
+                * `AchievementIndexItem`
+* `/classes`
+    * `ClassRowIndex`
+        * `ClassRowIndexItem`
+    * `CategoryComponent`
+        * `CategoryIndex`
+            * `CategoryIndexItem`
