@@ -27,3 +27,10 @@
     * `CategoryComponent`
         * `CategoryIndex`
             * `CategoryIndexItem`
+* `/classes/:category`
+    * `CategoryRowComponent`
+        * `RowIconIndex`
+        * `RowIconItem`
+    * `CategoryComponent`
+        * `CategoryIndex`
+            * `CategoryIndexItem`
