@@ -54,4 +54,5 @@
             * `InfoIndexRowItem`
         * `ChallengeTiersIndex`
             * `TierIndexItem`
+        * `JoinChallengeComponent`
         
