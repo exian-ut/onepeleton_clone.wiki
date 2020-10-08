@@ -45,3 +45,13 @@
         * `ScheduleIndex`
         * `ScheduleIndexItem`
             * `JoinClassComponent`
+* `/challenges/active`
+    * `ChallengeComponent`
+        * `JoinChallengeComponent`
+* `/challenges/active/:challengeId`
+    * `DetailsComponent`
+        * `InfoIndex`
+            * `InfoIndexRowItem`
+        * `ChallengeTiersIndex`
+            * `TierIndexItem`
+        
