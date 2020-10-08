@@ -45,10 +45,10 @@
         * `ScheduleIndex`
         * `ScheduleIndexItem`
             * `JoinClassComponent`
-* `/challenges/active`
+* `/challenges/:status`
     * `ChallengeComponent`
         * `JoinChallengeComponent`
-* `/challenges/active/:challengeId`
+* `/challenges/:status/:challengeId`
     * `DetailsComponent`
         * `InfoIndex`
             * `InfoIndexRowItem`
