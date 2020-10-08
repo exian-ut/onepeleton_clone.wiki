@@ -28,9 +28,20 @@
         * `CategoryIndex`
             * `CategoryIndexItem`
 * `/classes/:category`
-    * `CategoryRowComponent`
-        * `RowIconIndex`
-        * `RowIconItem`
+    * `CategoryNavComponent`
+        * `CategoryNavIndex`
+        * `CategoryNavIndexItem`
     * `CategoryComponent`
         * `CategoryIndex`
             * `CategoryIndexItem`
+* `/schedule/:category`
+    * `CategoryNavComponent`
+        * `CategoryNavIndex`
+        * `CategoryNavIndexItem`
+    * `DateNavComponent`
+        * `DateNavIndex`
+        * `DateNavItem`
+    * `ScheduleComponent`
+        * `ScheduleIndex`
+        * `ScheduleIndexItem`
+            * `JoinClassComponent`
