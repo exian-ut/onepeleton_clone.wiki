@@ -12,17 +12,20 @@ UnoPeloton, a OnePeloton clone, is a website that displays OnePeloton's products
 * Users can view other member's profile 
 * Viewing other member's profile will utilize the reading operation of CRUD
 * The reading operation will allow for the display of a user's completed classes through associations 
+* Delete and Create operation will allow users to unfollow/follow other users 
 ### 4. Classes (10/18/2020, 3 days)
 * Users sign up for an instructor-led workout
 * Users can browse different category of classes
 * Users can cancel previously signed-up classes 
 * Live & Upcoming section displays upcoming classes with countdown 
 * The update operation will be utilized to display a live count of how many users are signed up for a single class 
+* Delete operation will be used to allow users to unfollow a class 
 ### 5. Challenges (10/20/2020, 2 days)
 * Users can browse different challenges
 * Users can join challenges
 * Users can view upcoming, active, and completed challenges
 * Each challenge displays the number of participants 
+* Delete operation will allow users to unfollow a challenge 
 ### 6. Schedule (10/22/2020, 2 days)
 * Users can view a complete schedule of classes that are coming up 
 * Users can cancel/join a class 
