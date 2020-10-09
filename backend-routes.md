@@ -6,9 +6,6 @@
 ## API Endpoints
 ### `users`
 * `GET /api/users/:id` - returns a user's information for User Search feature 
-* `GET /api/users/:user_id/classes` - returns information about classes that a user has signed up for
-* `GET /api/users/:user_id/user_follows` - returns all users that a user is following 
-* `GET /api/users/:user_id/user_challenges` - returns all challenges of a user 
 * `POST /api/users` - sign up user 
 
 ### `session`
@@ -19,9 +16,11 @@
 * `GET /api/classes` - returns information about all classes 
 * `GET /api/classes/:id` - returns information about a class 
 * `GET /api/classes/:category` - returns information about all classes of a category 
+* `GET /api/users/:user_id/classes` - returns information about classes that a user has signed up for
 
 ### `challenges`
 * `GET /api/challenges` - returns info about all challenges
+* `GET /api/users/:user_id/user_challenges` - returns all challenges of a user 
 * `GET /api/challenges/:id` - returns information about a single challenge
 * `POST /api/challenges/:id/user_challenges` - follow a challenge using `current_user.id` as `user_id`
 
@@ -30,8 +29,10 @@
 * `DELETE /api/user_classes/:id` - unfollow a class 
 
 ### `user_follows`
+* `GET /api/users/:user_id/user_follows` - returns all users that a user is following 
 * `POST /api/users/:user_id/user_follows` - follow a user with user_id as `followed_user_id` and `current_user.id` as `user_id`
 * `DELETE /api/user_follows/:id` - unfollow a user 
 
 ### `user_challenges`
+* `GET /api/users/:user_id/user_challenges` - returns all challenges of a user 
 * `DELETE /api/user_challenges/:id` - unfollow a challenge
