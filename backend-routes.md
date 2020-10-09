@@ -34,4 +34,4 @@
 * `DELETE /api/user_follows/:id` - unfollow a user 
 
 ### `user_challenges`
-* `DELETE /api/user_challenges/:id - unfollow a challenge
+* `DELETE /api/user_challenges/:id` - unfollow a challenge
