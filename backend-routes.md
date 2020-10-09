@@ -10,12 +10,8 @@
 * `GET /api/users/:user_id/user_follows` - returns all users that a user is following 
 * `GET /api/users/:user_id/user_challenges` - returns all challenges of a user 
 * `POST /api/users` - sign up user 
-* `POST /api/users/:user_id/classes/:id` - follow a class 
-* `POST /api/users/:user_id/user_follows/:id` - follow a user 
-* `POST /api/users/:user_id/challenges/:id` - follow a challenge
-* `DELETE /api/users/:user_id/classes/:id` - unfollow a class 
-* `DELETE /api/users/:user_id/user_follows/:id` - unfollow a user 
-* `DELETE /api/users/:user_id/user_challenges/:id` - unfollow a challenge
+* `POST /api/users_classes` - follow a class with user information in payload of AJAX request 
+* `POST /api/users/:user_id/user_follows` - follow a user with user_id as `followed_user_id` and `current_user.id` as `user_id`
 
 ### `session`
 * `POST /api/session` - log in
@@ -29,3 +25,13 @@
 ### `challenges`
 * `GET /api/challenges` - returns info about all challenges
 * `GET /api/challenges/:id` - returns information about a single challenge
+* `POST /api/challenges/:id/user_challenges` - follow a challenge using `current_user.id` as `user_id`
+
+### `user_classes`
+* `DELETE /api/user_classes/:id` - unfollow a class 
+
+### `user_follows`
+* `DELETE /api/user_follows/:id` - unfollow a user 
+
+### `user_challenges`
+* `DELETE /api/user_challenges/:id - unfollow a challenge
