@@ -20,9 +20,7 @@
 
 ### `challenges`
 * `GET /api/challenges` - returns info about all challenges
-* `GET /api/users/:user_id/user_challenges` - returns all challenges of a user 
 * `GET /api/challenges/:id` - returns information about a single challenge
-* `POST /api/challenges/:id/user_challenges` - follow a challenge using `current_user.id` as `user_id`
 
 ### `user_classes`
 * `POST /api/users_classes` - follow a class with user information in payload of AJAX request 
@@ -35,4 +33,5 @@
 
 ### `user_challenges`
 * `GET /api/users/:user_id/user_challenges` - returns all challenges of a user 
+* `POST /api/challenges/:id/user_challenges` - follow a challenge using `current_user.id` as `user_id`
 * `DELETE /api/user_challenges/:id` - unfollow a challenge
