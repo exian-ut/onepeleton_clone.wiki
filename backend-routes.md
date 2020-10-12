@@ -13,7 +13,6 @@
 * `DELETE /api/session` - log out 
 
 ### `workout_classes`
-* `GET /api/workout_classes` - returns information about all classes 
 * `GET /api/workout_classes/:id` - returns information about a class 
 * `GET /api/users/:user_id/workout_classes` - returns information about classes that a user has signed up for
 
