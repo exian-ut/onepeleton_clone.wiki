@@ -24,11 +24,21 @@
 | `skill_level`    | string    | not null                           |
 | `category`       | string    | not null                           |
 | `instructor_id`  | integer   | not null, indexed, foreign key     |
+| `category_id`    | integer   | not null, indexed, foreign key     |
 | `created_at`     | datetime  | not null                           |
 | `updated_at`     | datetime  | not null                           |
 * index on name, unique: true 
 * index on instructor_id, unique: true 
 * as of now a class has_one instructor
+
+# `categories`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| name        | string    | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+* index on name, unique: true 
 
 # `user_classes`
 | column name   | data type | details                        |
