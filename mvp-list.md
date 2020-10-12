@@ -38,3 +38,5 @@ UnoPeloton, a OnePeloton clone, is a website that displays OnePeloton's products
 * Displays Peloton's bike products
 ### BONUS: Cart
 * Users can add items to cart 
+### BONUS: Instructors
+* Create instructor tables/models
