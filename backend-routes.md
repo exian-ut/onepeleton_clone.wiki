@@ -12,10 +12,10 @@
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out 
 
-### `classes`
-* `GET /api/classes` - returns information about all classes 
-* `GET /api/classes/:id` - returns information about a class 
-* `GET /api/users/:user_id/classes` - returns information about classes that a user has signed up for
+### `workout_classes`
+* `GET /api/workout_classes` - returns information about all classes 
+* `GET /api/workout_classes/:id` - returns information about a class 
+* `GET /api/users/:user_id/workout_classes` - returns information about classes that a user has signed up for
 
 ### `categories`
 * `GET /api/classes/category` - returns information about all categories
