@@ -1,9 +1,9 @@
 ## Frontend Routes
 * `/login`
-    * `SessionForm` 
+    * `LoginForm` 
     * `SigninContainer`
 * `/signup`
-    * `SessionForm` 
+    * `SignUpForm` 
     * `SignupContainer`
 * `/users/:userId`
     * `ProfileComponent`
