@@ -15,7 +15,7 @@
 * index on email, unique: true
 * index on session_token, unique: true 
 
-# `classes`
+# `workout_classes`
 | column name      | data type | details                            |
 |------------------|-----------|------------------------------------|
 | `id`             | integer   | not null, primary key              |
