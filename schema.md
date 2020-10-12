@@ -28,7 +28,7 @@
 | `created_at`     | datetime  | not null                           |
 | `updated_at`     | datetime  | not null                           |
 * index on name, unique: true 
-* index on instructor_id, unique: true
+* index on instructor_id
 * index on category_id  
 * as of now a class has_one instructor
 
