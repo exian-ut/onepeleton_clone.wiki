@@ -21,7 +21,7 @@
         name: "Slow and Steady",
         date: "2020-10-15 16:00:00",
         skillLevel: "intermediate",
-        category: "cycling",
+        categoryId: 1,
         instructorId: 2
       },
       5: {
@@ -29,8 +29,14 @@
         name: "Morning HIIT",
         date: "2020-11-05 07:00:00",
         skillLevel: "advanced",
-        category: "cardio",
+        categoryId: 1,
         instructorId: 2
+      }
+    },
+    categories: {
+      1:  {
+       id: 1,
+       name: "Strength"
       }
     },
     challenges: {
