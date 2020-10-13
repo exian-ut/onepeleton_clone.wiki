@@ -17,8 +17,8 @@
 * `GET /api/users/:user_id/workout_classes` - returns information about classes that a user has signed up for
 
 ### `categories`
-* `GET /api/classes/category` - returns information about all categories
-* `GET /api/classes/category/:id` - returns information about a single category
+* `GET /api/category` - returns information about all categories
+* `GET /api/classes/category/:id` - returns information about a category's classes
 
 ### `challenges`
 * `GET /api/challenges` - returns info about all challenges
