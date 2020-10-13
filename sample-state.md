@@ -15,7 +15,7 @@
         isInstructor: true/false
       }
     },
-    classes: {
+    workoutClasses: {
       1: {
         id: 1,
         name: "Slow and Steady",
