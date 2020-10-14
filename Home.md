@@ -1,6 +1,6 @@
 Welcome to the onepeleton_clone wiki!
 # UnoPeloton Design Documents
-[UnoPeloton Live](https://github.com/eric2523/onepeleton_clone/wiki)
+[UnoPeloton Live](https://unopeleton.herokuapp.com/#/)
 * [MVP list](https://github.com/eric2523/onepeleton_clone/wiki/mvp-list)
 * [Schema](https://github.com/eric2523/onepeleton_clone/wiki/schema)
 * [Sample State](https://github.com/eric2523/onepeleton_clone/wiki/Sample-State)
