@@ -24,9 +24,9 @@
 * `GET /api/challenges` - returns info about all challenges
 * `GET /api/challenges/:id` - returns information about a single challenge
 
-### `user_classes`
-* `POST /api/users_classes` - follow a class with user information in payload of AJAX request 
-* `DELETE /api/user_classes/:id` - unfollow a class 
+### `users_workout_classes`
+* `POST /api/users_workout_classes` - follow a class with user information in payload of AJAX request 
+* `DELETE /api/user_workout_classes/:id` - unfollow a class 
 
 ### `user_follows`
 * `GET /api/users/:user_id/user_follows` - returns all users that a user is following 
