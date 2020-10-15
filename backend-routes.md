@@ -26,7 +26,7 @@
 
 ### `users_workout_classes`
 * `POST /api/users_workout_classes` - follow a class with user information in payload of AJAX request 
-* `DELETE /api/user_workout_classes/:id` - unfollow a class 
+* `DELETE /api/users_workout_classes/:id` - unfollow a class 
 
 ### `user_follows`
 * `GET /api/users/:user_id/user_follows` - returns all users that a user is following 
