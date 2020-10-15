@@ -40,7 +40,7 @@
 | updated_at  | datetime  | not null                       |
 * index on name, unique: true 
 
-# `user_classes`
+# `users_workout_classes`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
