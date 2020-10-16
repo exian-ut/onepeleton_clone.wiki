@@ -87,4 +87,25 @@
 * user_id references users
 * challenge_id references challenges
 * index on [:user_id, :challenge_id], unique: true
-// pairing will allow for a user to follow one challenge once 
+
+# `songs`
+| column name        | data type | details                        |
+|--------------------|-----------|--------------------------------|
+| `id`               | integer   | not null, primary key          |
+| `name`             | string    | not null                       |
+| `artist`           | string    | not null                       |
+| `created_at`       | datetime  | not null                       |
+| `updated_at`       | datetime  | not null                       |
+* index on :name 
+* index on artist 
+
+# `workout_class_songs`
+| column name        | data type | details                        |
+|--------------------|-----------|--------------------------------|
+| `id`               | integer   | not null, primary key          |
+| `song_id`          | integer   | not null, indexed, foreign key |
+| `workout_class_id` | integer   | not null, indexed, foreign key |
+| `created_at`       | datetime  | not null                       |
+| `updated_at`       | datetime  | not null                       |
+* song_id references songs
+* workout_class_id references workout_classes 
