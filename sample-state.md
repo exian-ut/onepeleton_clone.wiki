@@ -60,6 +60,13 @@
         classId: 5
       }
     },
+    workoutClassSongs: {
+      1: {
+        id: 1,
+        songId: 2,
+        workoutClassId: 3 
+     }
+    },
     userFollows: {
       1: {
         id: 1,
