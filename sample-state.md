@@ -48,6 +48,13 @@
         active: true/false
       }
     },
+    songs: {
+      13: {
+        id: 13,
+        name: "Power",
+        artist: "Kanye West"
+      }
+    },
     userClasses: {
       1: {
         id: 1,
